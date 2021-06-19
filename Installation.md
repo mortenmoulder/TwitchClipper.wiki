@@ -7,7 +7,7 @@ Every operating system needs to have the .NET SDK installed, which gives you acc
 ## Installation
 Head over to one of the subpages to view the steps required to install TwitchClipper.
 
-Windows: 
-Debian 9:
-Debian 10:
-MacOS:
+* Windows: https://github.com/mortenmoulder/TwitchClipper/wiki/Windows
+* Debian 9: https://github.com/mortenmoulder/TwitchClipper/wiki/Debian-9
+* Debian 10: https://github.com/mortenmoulder/TwitchClipper/wiki/Debian-10
+* MacOS: https://github.com/mortenmoulder/TwitchClipper/wiki/MacOS
