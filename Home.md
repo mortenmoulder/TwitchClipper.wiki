@@ -1,4 +1,4 @@
 Welcome to the TwitchClipper wiki!
 
-Here are a few links to some pages:
+Check the sidebar for links to appropriate pages!
 
