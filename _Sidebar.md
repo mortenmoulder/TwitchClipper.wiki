@@ -1,11 +1,11 @@
 <ul>
-  <li>[Home](https://github.com/mortenmoulder/TwitchClipper/wiki)</li>
-  <li>[Installation](https://github.com/mortenmoulder/TwitchClipper/wiki/Installation)</li>
+  <li><a href="https://github.com/mortenmoulder/TwitchClipper/wiki">Home</a></li>
+  <li><a href="https://github.com/mortenmoulder/TwitchClipper/wiki/Installation">Installation</a></li>
     <ul>
-      <li>[Windows](https://github.com/mortenmoulder/TwitchClipper/wiki/Installation)</li>
-      <li>[Debian 9](https://github.com/mortenmoulder/TwitchClipper/wiki/Installation)</li>
-      <li>[Debian 10](https://github.com/mortenmoulder/TwitchClipper/wiki/Installation)</li>
-      <li>[MacOS](https://github.com/mortenmoulder/TwitchClipper/wiki/Installation)</li>
+      <li><a href="https://github.com/mortenmoulder/TwitchClipper/wiki">Windows</a></li>
+      <li><a href="https://github.com/mortenmoulder/TwitchClipper/wiki">Debian 9</a></li>
+      <li><a href="https://github.com/mortenmoulder/TwitchClipper/wiki">Debian 10</a></li>
+      <li><a href="https://github.com/mortenmoulder/TwitchClipper/wiki">MacOS</a></li>
     </ul>
 </li>
 </ul>
