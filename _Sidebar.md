@@ -4,5 +4,5 @@
   * [Debian 9](https://github.com/mortenmoulder/TwitchClipper/wiki/Debian-9)
   * [Debian 10](https://github.com/mortenmoulder/TwitchClipper/wiki/Debian-10)
   * [MacOS](https://github.com/mortenmoulder/TwitchClipper/wiki/MacOS)
-- [Custom save expression](https://github.com/mortenmoulder/TwitchClipper/wiki/Custom-save-expressions)
+- [Custom save expressions](https://github.com/mortenmoulder/TwitchClipper/wiki/Custom-save-expressions)
 - [Language support](https://github.com/mortenmoulder/TwitchClipper/wiki/Language-support)
