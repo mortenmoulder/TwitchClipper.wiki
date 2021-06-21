@@ -1,4 +1,5 @@
 - [Home](https://github.com/mortenmoulder/TwitchClipper/wiki)
+- [Command line arguments](https://github.com/mortenmoulder/TwitchClipper/wiki/Command-line-arguments)
 - [Installation](https://github.com/mortenmoulder/TwitchClipper/wiki/Installation)
   * [Windows](https://github.com/mortenmoulder/TwitchClipper/wiki/Windows)
   * [Debian 9](https://github.com/mortenmoulder/TwitchClipper/wiki/Debian-9)
