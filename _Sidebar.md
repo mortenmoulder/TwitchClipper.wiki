@@ -7,3 +7,4 @@
   * [MacOS](https://github.com/mortenmoulder/TwitchClipper/wiki/MacOS)
 - [Custom save expressions](https://github.com/mortenmoulder/TwitchClipper/wiki/Custom-save-expressions)
 - [Language support](https://github.com/mortenmoulder/TwitchClipper/wiki/Language-support)
+- [Archiving](https://github.com/mortenmoulder/TwitchClipper/wiki/Archiving)
