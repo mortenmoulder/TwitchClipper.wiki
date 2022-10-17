@@ -37,6 +37,7 @@ your expression should look like this:
 | game_id          | ID of the game being played          | 18122                           |
 | title            | Title of the clip                    | OMEGALUL                        |
 | viewcount        | The clip's view count                | 125129                          |
+| uploader         | Who created the clip                 | mortenmoulder                   |
 
 ### Dates
 | Expression       | Value                                | Example value                   |
